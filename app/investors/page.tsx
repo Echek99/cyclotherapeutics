@@ -1,7 +1,13 @@
-"use client";
 
-import { ArrowUpRight, FileText, PieChart } from "lucide-react";
+
+import { ArrowUpRight, FileText, BarChart3, Users, PieChart } from "lucide-react";
+import { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+    title: "Investors | NASDAQ: CYTH",
+    description: "Investor relations, stock information, SEC filings, and corporate governance for Cyclo Therapeutics (NASDAQ: CYTH).",
+};
 
 export default function InvestorsPage() {
     return (

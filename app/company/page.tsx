@@ -1,4 +1,4 @@
-"use client";
+
 
 import Image from "next/image";
 
@@ -30,6 +30,13 @@ const leaders = [
     }
 ];
 
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Our Leadership | Cyclo Therapeutics",
+    description: "Meet the experienced leadership team and board of directors driving our mission to develop life-changing therapies.",
+};
+
 export default function CompanyPage() {
     return (
         <div className="pt-24 min-h-screen bg-cyclo-navy text-white">
@@ -38,9 +45,18 @@ export default function CompanyPage() {
                 <h1 className="text-5xl md:text-7xl font-bold mb-6">
                     Driven by <span className="text-cyclo-teal">Purpose</span>
                 </h1>
-                <p className="text-xl text-cyclo-white/70 max-w-3xl mx-auto leading-relaxed">
+                <p className="text-xl text-cyclo-white/70 max-w-3xl mx-auto leading-relaxed mb-12">
                     Dedicated to developing life-changing medicines for patients and families living with challenging diseases.
                 </p>
+                <div className="max-w-4xl mx-auto rounded-2xl overflow-hidden border border-white/10 opacity-80 hover:opacity-100 transition-opacity">
+                    <Image
+                        src="/images/Innovation_Graphic.png"
+                        alt="Innovation and Purpose"
+                        width={1000}
+                        height={400}
+                        className="w-full h-auto"
+                    />
+                </div>
             </section>
 
             {/* Leadership Grid */}

@@ -1,6 +1,13 @@
-"use client";
+
 
 import { CheckCircle2, Circle } from "lucide-react";
+import Image from "next/image";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Clinical Pipeline | Cyclo Therapeutics",
+    description: "Track the progress of our clinical trials, including the TransportNPC™ Phase 3 study and our Phase 2b Alzheimer's program.",
+};
 
 export default function PipelinePage() {
     return (
@@ -19,6 +26,16 @@ export default function PipelinePage() {
 
             {/* Detailed Pipeline Table */}
             <section className="pb-24 px-6 max-w-7xl mx-auto">
+                <div className="mb-16 border border-white/10 rounded-xl overflow-hidden bg-white/5">
+                    <Image
+                        src="/images/CYTH_Pipeline_3.19.25-e1742582671674.png"
+                        alt="Cyclo Therapeutics Clinical Pipeline"
+                        width={1200}
+                        height={600}
+                        className="w-full h-auto"
+                    />
+                </div>
+
                 <div className="overflow-x-auto">
                     <div className="min-w-[800px] border border-white/10 rounded-lg bg-white/5">
                         {/* ID Header */}
@@ -85,7 +102,7 @@ export default function PipelinePage() {
                             The study targets the reduction of amyloid beta and tau proteins, leveraging the cholesterol
                             transport mechanism to clear toxic aggregates.
                         </p>
-                        <ul className="space-y-3">
+                        <ul className="space-y-3 mb-8">
                             <li className="flex items-center gap-3 text-sm text-cyclo-white/80">
                                 <CheckCircle2 className="w-5 h-5 text-cyclo-teal" /> Safety established
                             </li>
@@ -96,6 +113,15 @@ export default function PipelinePage() {
                                 <Circle className="w-5 h-5 text-cyclo-teal/50" /> Enrollment ongoing
                             </li>
                         </ul>
+                        <div className="rounded-lg overflow-hidden border border-white/10 bg-black/40 p-4">
+                            <Image
+                                src="/images/ALZ_Chart.png"
+                                alt="Alzheimer's Study Data"
+                                width={500}
+                                height={300}
+                                className="w-full h-auto"
+                            />
+                        </div>
                     </div>
                 </div>
             </section>

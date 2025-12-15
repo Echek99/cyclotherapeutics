@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function ScienceTeaser() {
     return (
@@ -50,7 +51,8 @@ export default function ScienceTeaser() {
                 </div>
 
                 {/* Visual - Right Side Interactive/Abstract */}
-                <div className="relative h-[600px] w-full bg-white/5 rounded-3xl border border-white/10 overflow-hidden backdrop-blur-sm group">
+                {/* Visual - Right Side Interactive/Abstract */}
+                <div className="relative h-[400px] md:h-[600px] w-full bg-white/5 rounded-3xl border border-white/10 overflow-hidden backdrop-blur-sm group hover:border-cyclo-teal/30 transition-colors">
                     <div className="absolute inset-0 bg-gradient-to-b from-transparent to-cyclo-navy/80 z-10" />
 
                     {/* Abstract Representation of Transport */}
@@ -61,12 +63,22 @@ export default function ScienceTeaser() {
                         className="absolute bottom-10 left-10 z-20"
                     >
                         <h3 className="text-3xl font-bold text-white mb-2">Trappsol® Cyclo™</h3>
-                        <p className="text-cyclo-teal font-mono">Molecular Structure</p>
+                        <p className="text-cyclo-teal font-mono mb-2">Molecular Structure</p>
+                        <p className="text-white/60 text-sm max-w-xs">
+                            7 glucose units forming a toroidal ring with a hydrophobic cavity and hydrophilic exterior.
+                        </p>
                     </motion.div>
 
-                    {/* Placeholder for 3D loop */}
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] opacity-30 group-hover:opacity-100 transition-opacity duration-700">
-                        <div className="w-full h-full border-[20px] border-cyclo-teal/20 rounded-full animate-[spin_20s_linear_infinite] border-t-cyclo-teal" />
+                    {/* 3D Molecular Render */}
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[90%] flex items-center justify-center p-8">
+                        <div className="relative w-full h-full max-w-[500px] max-h-[500px]">
+                            <Image
+                                src="/images/CYTH_MOA_TrapsolCell-04.png"
+                                alt="Trappsol Cyclo Molecular Structure"
+                                fill
+                                className="object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-1000"
+                            />
+                        </div>
                     </div>
                 </div>
             </div>

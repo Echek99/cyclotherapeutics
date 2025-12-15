@@ -38,11 +38,11 @@ export default function InteractivePipeline() {
                             </div>
 
                             <div className="lg:col-span-8 space-y-4">
-                                <div className="flex justify-between text-xs font-bold tracking-widest uppercase text-white/40 mb-2">
+                                <div className="flex justify-between text-[10px] md:text-xs font-bold tracking-widest uppercase text-white/40 mb-2">
                                     <span>Phase 1</span>
                                     <span>Phase 2</span>
                                     <span className="text-cyclo-teal">Phase 3</span>
-                                    <span>Approval</span>
+                                    <span className="hidden sm:inline">Approval</span>
                                 </div>
                                 <div className="h-3 bg-white/10 rounded-full overflow-hidden relative">
                                     <motion.div
@@ -66,11 +66,11 @@ export default function InteractivePipeline() {
                             </div>
 
                             <div className="lg:col-span-8 space-y-4">
-                                <div className="flex justify-between text-xs font-bold tracking-widest uppercase text-white/40 mb-2">
+                                <div className="flex justify-between text-[10px] md:text-xs font-bold tracking-widest uppercase text-white/40 mb-2">
                                     <span>Phase 1</span>
                                     <span className="text-cyclo-teal">Phase 2</span>
                                     <span>Phase 3</span>
-                                    <span>Approval</span>
+                                    <span className="hidden sm:inline">Approval</span>
                                 </div>
                                 <div className="h-3 bg-white/10 rounded-full overflow-hidden relative">
                                     <motion.div

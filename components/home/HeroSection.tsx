@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
 export default function HeroSection() {
@@ -20,7 +21,7 @@ export default function HeroSection() {
                 />
             </div>
 
-            <div className="relative z-10 max-w-[1400px] mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center w-full pt-32 md:pt-40 lg:pt-20">
+            <div className="relative z-10 max-w-[1400px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full pt-32 md:pt-40 lg:pt-20">
 
                 {/* Left: Typography & Content */}
                 <div className="lg:col-span-7 flex flex-col items-start text-left">
@@ -65,29 +66,28 @@ export default function HeroSection() {
                 </div>
 
                 {/* Right: Visual Void / 3D Placeholder */}
-                <div className="lg:col-span-5 relative h-[600px] flex items-center justify-center">
-                    {/* 
-                This area is reserved for a suspended 3D molecule or abstract cell render.
-                For now, we create a CSS representation.
-             */}
+                <div className="lg:col-span-5 relative h-[400px] md:h-[600px] flex items-center justify-center mt-12 lg:mt-0">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.8 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 1.5, delay: 0.2 }}
-                        className="relative w-full h-full"
+                        className="relative w-full h-full flex items-center justify-center"
                     >
                         <div className="absolute inset-0 bg-gradient-to-tr from-cyclo-blue/20 to-transparent rounded-full blur-3xl animate-pulse" />
 
-                        {/* Abstract Ring */}
-                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] border border-white/10 rounded-full flex items-center justify-center">
-                            <div className="w-[300px] h-[300px] border border-cyclo-teal/20 rounded-full flex items-center justify-center animate-[spin_10s_linear_infinite]">
-                                <div className="w-4 h-4 bg-cyclo-teal rounded-full absolute top-0 left-1/2 -translate-x-1/2 shadow-[0_0_20px_#39d4c4]" />
-                            </div>
+                        {/* Floating 3D Icon */}
+                        <div className="relative w-full max-w-[300px] md:max-w-[500px] h-[300px] md:h-[600px] animate-[float_6s_ease-in-out_infinite]">
+                            <Image
+                                src="/images/CYTH_Icon_Float.png"
+                                alt="Trappsol Cyclo Systemic Delivery"
+                                fill
+                                className="object-contain drop-shadow-[0_0_50px_rgba(57,212,196,0.3)]"
+                            />
                         </div>
 
-                        <div className="absolute bottom-10 right-0 text-right">
-                            <p className="text-sm font-mono text-cyclo-teal">MOLECULAR TARGET</p>
-                            <p className="text-4xl font-bold text-white/10 tracking-widest">NPC1</p>
+                        <div className="absolute bottom-0 right-0 lg:bottom-10 text-right">
+                            <p className="text-xs md:text-sm font-mono text-cyclo-teal">DUAL DELIVERY</p>
+                            <p className="text-2xl md:text-4xl font-bold text-white tracking-widest">SYSTEMIC & CNS</p>
                         </div>
                     </motion.div>
                 </div>
