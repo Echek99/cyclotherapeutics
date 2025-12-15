@@ -1,6 +1,12 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "The Science | Cellular Transport Restoration",
+    description: "Discover how we target the root cause of NPC and Alzheimer's by restoring the body's natural cholesterol transport mechanisms.",
+};
 
 export default function SciencePage() {
     return (
@@ -35,19 +41,29 @@ export default function SciencePage() {
                         </p>
                     </div>
                 </div>
-                <div className="bg-white/5 rounded-2xl p-8 h-[400px] flex items-center justify-center border border-white/10 relative overflow-hidden">
-                    {/* IMAGE PLACEHOLDER: Diagram of a healthy cell membrane showing cholesterol integration */}
-                    <div className="absolute inset-0 bg-blue-500/10" />
-                    <span className="relative z-10 font-mono text-sm text-cyclo-teal">FIG 1: Healthy Cell Membrane</span>
+                <div className="bg-black/50 rounded-2xl h-[300px] md:h-[400px] border border-white/10 relative overflow-hidden group">
+                    <Image
+                        src="/images/CYTH_MOA_Graphic_10.18.21-02.png"
+                        alt="Healthy Cholesterol Transport"
+                        fill
+                        className="object-contain p-4 group-hover:scale-105 transition-transform duration-700"
+                    />
                 </div>
             </section>
 
             {/* The Problem */}
             <section className="py-16 bg-white/5 border-y border-white/5">
                 <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
-                    <div className="order-2 md:order-1 bg-red-900/10 rounded-2xl p-8 h-[400px] flex items-center justify-center border border-red-500/20 relative overflow-hidden">
-                        {/* IMAGE PLACEHOLDER: Diagram of lysosomal accumulation of cholesterol */}
-                        <span className="relative z-10 font-mono text-sm text-red-400">FIG 2: Lysosomal Storage Defect</span>
+                    <div className="order-2 md:order-1 bg-black rounded-2xl overflow-hidden border border-white/10 relative h-[300px] md:h-[400px]">
+                        <Image
+                            src="/images/CYTH_Staining2.png"
+                            alt="Lysosomal Cholesterol Accumulation"
+                            fill
+                            className="object-cover opacity-80"
+                        />
+                        <div className="absolute bottom-4 left-4 bg-black/80 px-3 py-1 rounded text-xs text-red-400 font-mono border border-red-900/50">
+                            FIG 2: CHOLESTEROL ACCUMULATION
+                        </div>
                     </div>
                     <div className="order-1 md:order-2">
                         <h2 className="text-3xl font-bold mb-6 text-white">When Transport Fails</h2>
@@ -65,6 +81,34 @@ export default function SciencePage() {
                         </div>
                     </div>
                 </div>
+            </section>
+
+            {/* Scientific Evidence */}
+            <section className="py-24 px-6 max-w-7xl mx-auto">
+                <h2 className="text-3xl font-bold mb-12 text-center text-white">Visible Cellular Impact</h2>
+                <div className="grid md:grid-cols-3 gap-6">
+                    <div className="space-y-4">
+                        <div className="relative h-64 rounded-xl overflow-hidden border border-white/20 bg-black">
+                            <Image src="/images/CYTH_Staining1.png" alt="Healthy Control" fill className="object-contain hover:scale-105 transition-transform duration-700" />
+                        </div>
+                        <h4 className="font-bold text-cyclo-teal text-center">Healthy Control</h4>
+                    </div>
+                    <div className="space-y-4">
+                        <div className="relative h-64 rounded-xl overflow-hidden border border-white/20 bg-black">
+                            <Image src="/images/CYTH_Staining2.png" alt="Disease State" fill className="object-contain hover:scale-105 transition-transform duration-700" />
+                        </div>
+                        <h4 className="font-bold text-red-400 text-center">Disease State (NPC)</h4>
+                    </div>
+                    <div className="space-y-4">
+                        <div className="relative h-64 rounded-xl overflow-hidden border border-white/20 bg-black">
+                            <Image src="/images/CYTH_Staining3.png" alt="Treated with Trappsol" fill className="object-contain hover:scale-105 transition-transform duration-700" />
+                        </div>
+                        <h4 className="font-bold text-green-400 text-center">Treated with Trappsol®</h4>
+                    </div>
+                </div>
+                <p className="text-center text-cyclo-white/50 text-sm mt-8 max-w-2xl mx-auto font-mono">
+                    Filipin staining fluorescence microscopy showing reduction of cholesterol accumulation (filipin-positive inclusions) after treatment.
+                </p>
             </section>
 
             {/* The Solution */}

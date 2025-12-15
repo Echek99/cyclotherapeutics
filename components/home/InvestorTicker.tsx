@@ -24,7 +24,7 @@ export default function InvestorTicker() {
                 <div className="flex-1 md:pl-12 w-full md:w-auto">
                     <div className="flex items-center justify-between md:justify-end gap-4 p-3 rounded-md bg-white/5 border border-white/5 hover:bg-white/10 transition-colors cursor-pointer group">
                         <span className="text-xs text-cyclo-teal font-bold uppercase whitespace-nowrap px-2 py-1 bg-cyclo-teal/10 rounded">Press Release</span>
-                        <p className="text-sm text-white truncate max-w-md group-hover:text-cyclo-teal transition-colors">
+                        <p className="text-sm text-white truncate max-w-[200px] md:max-w-md group-hover:text-cyclo-teal transition-colors">
                             Cyclo Therapeutics Announces Positive Interim Data from TransportNPC Study
                         </p>
                         <ArrowUpRight className="w-4 h-4 text-white/50 group-hover:text-white transition-colors" />

@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Quote } from "lucide-react";
+import Image from "next/image";
 
 const stories = [
     {
@@ -60,9 +61,9 @@ export default function PatientStories() {
                                 "{story.quote}"
                             </p>
                             <div className="flex items-center gap-4">
-                                <div className={`w-12 h-12 rounded-full ${story.imageClass} flex items-center justify-center text-xs text-white/90 border-0`}>
-                                    {/* IMAGE PLACEHOLDER: Patient portrait or representational icon */}
-                                    IMG
+                                <div className={`relative w-16 h-16 rounded-full overflow-hidden border-2 border-cyclo-teal/20 bg-gray-100 flex items-center justify-center`}>
+                                    {/* Placeholder for future user uploads */}
+                                    <div className="w-full h-full bg-cyclo-navy/5" />
                                 </div>
                                 <div>
                                     <h4 className="text-cyclo-navy font-bold">{story.name}</h4>
