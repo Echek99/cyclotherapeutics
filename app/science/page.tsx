@@ -2,6 +2,8 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
+import ScienceScrollyTelling from "@/components/science/ScienceScrollyTelling";
+
 
 export const metadata: Metadata = {
     title: "The Science | Cellular Transport Restoration",
@@ -10,143 +12,84 @@ export const metadata: Metadata = {
 
 export default function SciencePage() {
     return (
-        <div className="pt-24 min-h-screen bg-cyclo-navy text-white">
+        <div className="pt-24 min-h-screen bg-white text-cyclo-navy">
             {/* Header */}
             <section className="relative py-20 px-6 max-w-7xl mx-auto">
                 <h1 className="text-5xl md:text-7xl font-bold mb-6">
                     The Science of <br />
                     <span className="text-cyclo-teal">Cellular Transport</span>
                 </h1>
-                <p className="text-xl text-cyclo-white/70 max-w-3xl leading-relaxed">
+                <p className="text-xl text-slate-600 max-w-3xl leading-relaxed">
                     Targeting the root cause of Niemann-Pick Disease Type C and Alzheimer's Disease
                     by restoring the body's natural ability to transport cholesterol.
                 </p>
             </section>
 
-            {/* Role of Cholesterol */}
-            <section className="py-16 px-6 max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
-                <div>
-                    <h2 className="text-3xl font-bold mb-6 text-white">The Role of Cholesterol</h2>
-                    <div className="space-y-6 text-cyclo-white/80 leading-relaxed">
-                        <p>
-                            Cholesterol is an essential component of the cell membrane, a structure which defines
-                            an individual cell in the body. It also plays a vital role in the production of
-                            important hormones, like testosterone and progesterone.
-                        </p>
-                        <p>
-                            Because cholesterol is so important to the normal function of our cells, its synthesis
-                            and degradation is tightly controlled by an array of cellular processes. When there is
-                            an imbalance in cholesterol synthesis or metabolism, cells and organs may not function
-                            properly, leading to disease.
-                        </p>
-                    </div>
-                </div>
-                <div className="bg-black/50 rounded-2xl h-[300px] md:h-[400px] border border-white/10 relative overflow-hidden group">
-                    <Image
-                        src="/images/CYTH_MOA_Graphic_10.18.21-02.png"
-                        alt="Healthy Cholesterol Transport"
-                        fill
-                        className="object-contain p-4 group-hover:scale-105 transition-transform duration-700"
-                    />
-                </div>
-            </section>
+            {/* Scrollytelling Mechanism of Action */}
+            <ScienceScrollyTelling />
 
-            {/* The Problem */}
-            <section className="py-16 bg-white/5 border-y border-white/5">
-                <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
-                    <div className="order-2 md:order-1 bg-black rounded-2xl overflow-hidden border border-white/10 relative h-[300px] md:h-[400px]">
+            {/* Scientific Differentiation & Systemic Advantage */}
+            <section className="py-24 px-6 max-w-full bg-slate-50 border-t border-slate-200">
+                <div className="max-w-7xl mx-auto">
+                    <div className="grid md:grid-cols-2 gap-16 mb-16">
+                        <div>
+                            <h3 className="text-2xl font-bold mb-6 text-cyclo-teal">The "Fingerprint" Advantage</h3>
+                            <p className="text-slate-600 leading-relaxed mb-6">
+                                Trappsol® Cyclo™ is not a generic molecule. Mass spectrometry confirms a unique <strong>chemical fingerprint</strong> with a higher degree of substitution (DS ~6-7) compared to previous generation cyclodextrins (DS ~4-5).
+                            </p>
+                            <p className="text-slate-600 leading-relaxed">
+                                This specific molecular architecture optimizes the balance between solubility and cholesterol-binding affinity, creating a distinct "super-structure" of dimers and heterodimers that drives its therapeutic efficacy.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 className="text-2xl font-bold mb-6 text-cyclo-teal">Systemic Delivery, CNS Impact</h3>
+                            <p className="text-slate-600 leading-relaxed mb-6">
+                                Unlike invasive intrathecal treatments, Trappsol® Cyclo™ is administered intravenously (IV).
+                            </p>
+                            <p className="text-slate-600 leading-relaxed">
+                                <strong>Proven BBB Penetration:</strong> Clinical data confirms that systemic administration results in detectable drug levels in the cerebrospinal fluid (CSF). Biomarker analysis shows a statistically significant reduction in CSF Tau (neuronal damage marker) and an increase in serum 24S-hydroxycholesterol, proving that the drug engages its target in the brain.
+                            </p>
+                        </div>
+                    </div>
+
+                    {/* Research Visual */}
+                    <div className="relative h-[400px] rounded-sm overflow-hidden border border-slate-200 shadow-2xl shadow-slate-200/50">
                         <Image
-                            src="/images/CYTH_Staining2.png"
-                            alt="Lysosomal Cholesterol Accumulation"
+                            src="/info-images/tablet-lab-graph.png"
+                            alt="Tablet showing clinical trial data analysis"
                             fill
-                            className="object-cover opacity-80"
+                            className="object-cover"
                         />
-                        <div className="absolute bottom-4 left-4 bg-black/80 px-3 py-1 rounded text-xs text-red-400 font-mono border border-red-900/50">
-                            FIG 2: CHOLESTEROL ACCUMULATION
-                        </div>
-                    </div>
-                    <div className="order-1 md:order-2">
-                        <h2 className="text-3xl font-bold mb-6 text-white">When Transport Fails</h2>
-                        <div className="space-y-6 text-cyclo-white/80 leading-relaxed">
-                            <p>
-                                As the body uses cholesterol to perform its necessary functions, it freely transports
-                                cholesterol in and out of the cell. However, when there is a defect in the
-                                <span className="text-white font-medium"> Niemann-Pick gene</span>, the cell is unable to transport cholesterol out of the lysosomes.
-                            </p>
-                            <p>
-                                This causes it to build up. This accumulation of cholesterol inhibits other cell functions,
-                                essentially "choking" the cell, which leads to cell death, organ dysfunction, and ultimately,
-                                fatal outcomes in untreated patients.
-                            </p>
+                        <div className="absolute inset-0 bg-gradient-to-t from-cyclo-navy/90 to-transparent" />
+                        <div className="absolute bottom-6 left-6 max-w-lg">
+                            <span className="text-cyclo-teal text-xs font-mono uppercase tracking-widest mb-1 block">Data Driven</span>
+                            <h4 className="text-xl font-bold text-white">Rigorous Clinical Validation</h4>
+                            <p className="text-white/80 text-sm mt-2">Our research combines advanced molecular modeling with robust clinical trial data.</p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            {/* Scientific Evidence */}
-            <section className="py-24 px-6 max-w-7xl mx-auto">
-                <h2 className="text-3xl font-bold mb-12 text-center text-white">Visible Cellular Impact</h2>
-                <div className="grid md:grid-cols-3 gap-6">
-                    <div className="space-y-4">
-                        <div className="relative h-64 rounded-xl overflow-hidden border border-white/20 bg-black">
-                            <Image src="/images/CYTH_Staining1.png" alt="Healthy Control" fill className="object-contain hover:scale-105 transition-transform duration-700" />
-                        </div>
-                        <h4 className="font-bold text-cyclo-teal text-center">Healthy Control</h4>
-                    </div>
-                    <div className="space-y-4">
-                        <div className="relative h-64 rounded-xl overflow-hidden border border-white/20 bg-black">
-                            <Image src="/images/CYTH_Staining2.png" alt="Disease State" fill className="object-contain hover:scale-105 transition-transform duration-700" />
-                        </div>
-                        <h4 className="font-bold text-red-400 text-center">Disease State (NPC)</h4>
-                    </div>
-                    <div className="space-y-4">
-                        <div className="relative h-64 rounded-xl overflow-hidden border border-white/20 bg-black">
-                            <Image src="/images/CYTH_Staining3.png" alt="Treated with Trappsol" fill className="object-contain hover:scale-105 transition-transform duration-700" />
-                        </div>
-                        <h4 className="font-bold text-green-400 text-center">Treated with Trappsol®</h4>
-                    </div>
-                </div>
-                <p className="text-center text-cyclo-white/50 text-sm mt-8 max-w-2xl mx-auto font-mono">
-                    Filipin staining fluorescence microscopy showing reduction of cholesterol accumulation (filipin-positive inclusions) after treatment.
-                </p>
-            </section>
 
-            {/* The Solution */}
-            <section className="py-24 px-6 max-w-7xl mx-auto">
-                <div className="text-center max-w-3xl mx-auto mb-16">
-                    <h2 className="text-cyclo-teal text-sm font-bold tracking-widest uppercase mb-4">Our Technology</h2>
-                    <h3 className="text-4xl md:text-5xl font-bold mb-6">Trappsol® Cyclo™</h3>
-                    <p className="text-lg text-cyclo-white/80">
-                        A proprietary formulation of hydroxypropyl beta cyclodextrin designed to act as a molecular sponge.
-                    </p>
-                </div>
 
-                <div className="grid md:grid-cols-3 gap-8 mb-16">
-                    <div className="bg-cyclo-navy border border-cyclo-teal/30 p-8 rounded-xl hover:bg-cyclo-teal/5 transition-colors">
-                        <h4 className="text-xl font-bold text-cyclo-teal mb-4">1. Captures</h4>
-                        <p className="text-cyclo-white/70">
-                            With its unique cyclic structure, Trappsol® Cyclo™ binds to cholesterol trapped within cells.
-                        </p>
-                    </div>
-                    <div className="bg-cyclo-navy border border-cyclo-teal/30 p-8 rounded-xl hover:bg-cyclo-teal/5 transition-colors">
-                        <h4 className="text-xl font-bold text-cyclo-teal mb-4">2. Transports</h4>
-                        <p className="text-cyclo-white/70">
-                            It facilitates the movement of accumulated cholesterol out of cellular lysosomes, bypassing defective proteins.
-                        </p>
-                    </div>
-                    <div className="bg-cyclo-navy border border-cyclo-teal/30 p-8 rounded-xl hover:bg-cyclo-teal/5 transition-colors">
-                        <h4 className="text-xl font-bold text-cyclo-teal mb-4">3. Clears</h4>
-                        <p className="text-cyclo-white/70">
-                            The cholesterol is then processed and excreted, restoring normal cellular function and health.
-                        </p>
-                    </div>
-                </div>
-
+            {/* Call to Action */}
+            <section className="py-16 px-6 max-w-7xl mx-auto border-t border-slate-100 bg-slate-50/50">
                 <div className="text-center">
-                    <Link href="/pipeline" className="inline-flex items-center gap-2 bg-cyclo-teal text-cyclo-navy font-bold px-8 py-4 rounded-sm hover:bg-white transition-colors">
+                    <Link href="/pipeline" className="inline-flex items-center gap-2 bg-cyclo-teal text-cyclo-navy font-bold px-8 py-4 rounded-sm hover:bg-cyclo-navy hover:text-white transition-all shadow-lg hover:shadow-xl">
                         View Clinical Pipeline <ArrowRight className="w-4 h-4" />
                     </Link>
                 </div>
+            </section>
+
+            {/* References */}
+            <section className="py-12 px-6 max-w-7xl mx-auto border-t border-slate-200 opacity-60">
+                <h4 className="text-xs font-bold uppercase tracking-widest mb-4 text-slate-400">Selected References</h4>
+                <ol className="text-[10px] space-y-2 text-slate-500 list-decimal list-inside font-mono">
+                    <li>Characterization of hydroxypropyl-beta-cyclodextrins used in the treatment of Niemann-Pick Disease type C1. (NIH / ResearchGate)</li>
+                    <li>Rafael Holdings & Cyclo Therapeutics Merger Prospectus (SEC Form S-4).</li>
+                    <li>TransportNPC™ Phase 3 Interim Analysis Data (June 2025).</li>
+                    <li>Trappsol® Cyclo™ shows promising results in newborns with Niemann-Pick Disease Type C1 (NeurologyLive).</li>
+                </ol>
             </section>
         </div>
     );

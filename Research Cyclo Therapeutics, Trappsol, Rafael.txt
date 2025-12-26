@@ -1,0 +1,284 @@
+﻿EQUITY RESEARCH REPORT: RAFAEL HOLDINGS, INC. (NYSE: RFL) AND THE STRATEGIC INTEGRATION OF CYCLO THERAPEUTICS
+Date: December 21, 2025
+Subject: Comprehensive Analysis of Corporate Merger, Clinical Pipeline (Trappsol® Cyclo™), and Financial Outlook
+Ticker: NYSE: RFL; NASDAQ: CYTH (Delisted/Merged)
+________________
+1. Executive Summary and Investment Thesis
+The biotechnology sector, particularly within the niche of rare neurodegenerative diseases, is frequently characterized by a bifurcation between capital-rich holding entities and innovation-rich, cash-constrained clinical developers. The strategic merger between Rafael Holdings, Inc. and Cyclo Therapeutics, Inc., finalized in March 2025, represents a definitive resolution to this structural dichotomy. This report provides an exhaustive, forensic examination of the combined entity, analyzing the scientific differentiation of its lead asset, Trappsol® Cyclo™, the granular details of its pivotal Phase 3 TransportNPC™ trial, and the broader portfolio implications of its oncology holdings.
+As of late 2025, Rafael Holdings has effectively transitioned from a diversified real estate and passive pharmaceutical investment vehicle into a focused, late-stage biopharmaceutical operator. The primary value proposition of the merged entity rests on the clinical validation of Trappsol® Cyclo™ (hydroxypropyl-beta-cyclodextrin) for the treatment of Niemann-Pick Disease Type C1 (NPC1) and Alzheimer's Disease (AD).
+The investment thesis is predicated on three core pillars supported by the research data:
+1. Chemical Differentiation as a Moat: Mass spectrometry and ion mobility analyses confirm that Trappsol® Cyclo™ possesses a unique molecular fingerprint with a higher degree of hydroxypropyl substitution and a distinct heterodimer profile compared to competitor products like VTS-270 (Adrabetadex). This chemical distinction is hypothesized to drive superior systemic clearance of cholesterol and a more favorable safety profile regarding ototoxicity.1
+2. De-Risked Phase 3 Execution: The independent Data Monitoring Committee (DMC) review in June 2025 recommended the continuation of the TransportNPC™ trial following an interim analysis of 48-week data. This non-futility finding, combined with positive efficacy signals from a parallel pediatric sub-study showing disease stabilization in ~78% of infants, materially de-risks the final readout expected in 2026.4
+3. Financial Asymmetry: Following the sale of core real estate assets (520 Broad Street) and a successful $25 million rights offering in mid-2025, Rafael Holdings trades at a market capitalization that hovers near its cash value, effectively assigning negligible enterprise value to a Phase 3 asset eligible for a Priority Review Voucher (PRV) worth an estimated $80-$100 million.6
+This report dissects these elements, integrating data from SEC filings, clinical trial registries, peer-reviewed scientific literature, and corporate press releases to provide a definitive reference for institutional and professional stakeholders.
+________________
+2. Corporate Architecture: The Rafael-Cyclo Merger
+The corporate evolution of Rafael Holdings is a case study in strategic consolidation. The merger was not merely a financial transaction but a necessary operational integration to ensure the survival and progression of the Trappsol® Cyclo™ program.
+2.1 Pre-Merger Structural Dynamics
+Prior to the merger, Rafael Holdings, Inc. operated as a holding company with a unique dual-asset strategy. On one side, it held a portfolio of commercial real estate, most notably the IDT Corporation headquarters at 520 Broad Street in Newark, New Jersey, and commercial properties in Israel. On the other, it acted as a venture vehicle for pharmaceutical assets, primarily holding stakes in Rafael Pharmaceuticals (now Cornerstone) and LipoMedix.9
+Cyclo Therapeutics, Inc. (formerly CTD Holdings) was a standalone, publicly traded biotechnology firm (Nasdaq: CYTH) based in Gainesville, Florida. While possessing a promising proprietary cyclodextrin formulation, Cyclo faced the perennial "biotech valley of death"—the inability to fund capital-intensive Phase 3 trials from operating cash flow. Throughout 2023 and 2024, Rafael Holdings acted as a strategic lifeline, leading financing rounds and providing convertible debt to keep the TransportNPC™ trial afloat.11
+2.2 The Merger Transaction Mechanics
+On August 21, 2024, the entities entered into a definitive Agreement and Plan of Merger, amended in December 2024, aimed at consolidating Cyclo as a wholly-owned subsidiary. The transaction closed on March 25, 2025.13
+Valuation and Exchange Ratio:
+The merger was an all-stock transaction. The exchange ratio was calculated based on Rafael's Net Asset Value (NAV)—defined by its cash, marketable securities, and legacy investments—against a negotiated value for Cyclo shares.
+* Final Exchange Ratio: 0.3525 shares of Rafael Class B Common Stock for each share of Cyclo Common Stock.14
+* Implied Valuation: The deal valued Cyclo shares at approximately $0.95, representing a consolidation of interests rather than a high-premium exit. This valuation reflected the reality of the 2024 biotech capital markets, where standalone development companies with single assets faced severe liquidity discounts.13
+* Post-Merger Equity Split: Legacy Cyclo shareholders retained approximately 22.1% of the combined entity, while Rafael legacy shareholders retained the vast majority, ensuring continuity of control.13
+Dual-Class Share Structure and Governance:
+A critical aspect of Rafael Holdings' corporate governance is its dual-class structure, which preserves voting control for the founding Jonas family.
+* Class B Common Stock (RFL): Publicly traded on the NYSE. These shares carry one-tenth (1/10) of a vote per share.15
+* Class A Common Stock: Primarily held by Howard Jonas and affiliates. These shares carry three (3) votes per share.15
+* Implication: While Cyclo shareholders gained economic participation in a well-capitalized entity, their voting influence was diluted to approximately 12.9%. The merger effectively centralized decision-making power, allowing management to execute long-term clinical strategies without vulnerability to short-term activist pressure.15
+2.3 Post-Merger Operational Reorganization
+The integration precipitated a significant reshuffling of the executive suite to align with the new clinical focus.
+Leadership Transition (2025):
+* Howard Jonas (CEO & Chairman): Following the merger, Howard Jonas assumed the role of Chief Executive Officer. His ascent signals a transition from passive oversight to active operational management, underscoring the high stakes of the upcoming TransportNPC™ data readout.16
+* Bill Conkling: The former CEO of Rafael Holdings, who was instrumental in divesting the real estate portfolio to raise capital, transitioned to an advisory role. His tenure laid the financial groundwork for the merger.16
+* N. Scott Fine: The former CEO of Cyclo Therapeutics continues to lead the subsidiary's operations, ensuring continuity in the relationships with the NPC patient community and clinical investigators.14
+* Joshua Fine: Elected as Chief Operating Officer in August 2025, further integrating the legacy Cyclo management into the parent company structure.17
+This leadership structure reflects a hybrid model: the financial discipline and capital allocation strategy are driven by Rafael's legacy leadership (Jonas), while the clinical and scientific execution remains with the subject matter experts from Cyclo.
+________________
+3. The Scientific Engine: Trappsol® Cyclo™
+To evaluate the potential of Rafael Holdings, one must first understand the complex biochemistry of its lead asset. Trappsol® Cyclo™ is not a simple generic molecule; it is a complex mixture whose specific chemical "fingerprint" is the basis of its therapeutic hypothesis and intellectual property.
+3.1 Chemical Composition and the "Fingerprint"
+Trappsol® Cyclo™ is a proprietary formulation of hydroxypropyl-beta-cyclodextrin (HPβCD). Cyclodextrins are cyclic oligosaccharides consisting of glucopyranose units arranged in a torus (donut) shape. The molecule has a hydrophilic exterior, making it water-soluble, and a hydrophobic interior cavity capable of encapsulating lipophilic guests, such as cholesterol.1
+Differentiation from Generic HPβCD and VTS-270:
+Unlike small molecule drugs synthesized to be a single, pure entity (e.g., aspirin), HPβCD production involves the random substitution of hydroxypropyl groups onto the hydroxyl groups of the beta-cyclodextrin ring. This creates a mixture of isomers with varying Degrees of Substitution (DS).
+Research utilizing ion mobility mass spectrometry has elucidated critical differences between Trappsol® Cyclo™ and its primary historical competitor, VTS-270 (Adrabetadex):
+* Degree of Substitution (DS): Trappsol® Cyclo™ has a higher average degree of substitution (approximately 6-7 hydroxypropyl groups per molecule) compared to VTS-270, which has a lower DS (approximately 4-5).2
+* Molecular Complexity: Trappsol® Cyclo™ exhibits a more complex "heat map" in mass spectrometry analysis. It contains a higher prevalence of triply charged dimers and heterodimers (complexes formed between two different cyclodextrin molecules).3
+* Implications: The formation of these stable dimers suggests that Trappsol® Cyclo™ may have different binding kinetics for cholesterol. The higher DS increases solubility but also alters the interaction with cellular membranes. This specific "fingerprint" is not merely a manufacturing artifact; it is a reproducible chemical signature that Cyclo Therapeutics argues correlates with its specific safety and efficacy profile, distinguishing it from generic preparations or competitor products.2
+3.2 Mechanism of Action (MOA)
+The therapeutic mechanism of Trappsol® Cyclo™ addresses the fundamental cellular defect in Niemann-Pick Disease Type C1 (NPC1) and Alzheimer's Disease.
+Pathophysiology of Cholesterol Accumulation:
+* NPC1: In healthy cells, the NPC1 and NPC2 proteins facilitate the transport of cholesterol out of lysosomes. In NPC patients, mutations render these proteins non-functional, causing cholesterol to become trapped in the late endosomes/lysosomes. This "traffic jam" leads to lipid storage, cellular toxicity, and neurodegeneration.20
+* Alzheimer's Disease: Similar endosomal-lysosomal dysfunction is observed in AD. Cholesterol accumulation in lipid rafts promotes the amyloidogenic processing of Amyloid Precursor Protein (APP) into toxic Amyloid Beta (Aβ) and exacerbates Tau hyperphosphorylation.22
+Trappsol® Cyclo™ as a Cholesterol Shuttle:
+Trappsol® Cyclo™ functions as a "mimetic" of the NPC1 protein:
+1. Encapsulation: The hydrophobic cavity of the cyclodextrin traps the sequestered cholesterol.
+2. Mobilization: It transports the cholesterol out of the lysosome and into the cytosol.
+3. Clearance: Once mobilized, the cholesterol enters normal metabolic pathways (esterification) or is excreted from the cell.1
+Route of Administration: The Systemic Advantage:
+A critical differentiator for Trappsol® Cyclo™ is its route of administration. While competitors like VTS-270 relied on intrathecal (IT) administration (direct injection into the spine) to bypass the Blood-Brain Barrier (BBB), Trappsol® Cyclo™ is administered intravenously (IV).
+* BBB Penetration: Despite the general rule that large oligosaccharides do not cross the BBB, clinical data from Cyclo Therapeutics has demonstrated that IV administration results in detectable drug levels in the cerebrospinal fluid (CSF).
+* Biomarker Evidence: IV treatment leads to statistically significant changes in CNS biomarkers, specifically a reduction in CSF Tau (a marker of neuronal damage) and an increase in serum 24S-hydroxycholesterol (a marker of brain cholesterol metabolism).1 This suggests that the drug is successfully engaging its target in the brain via systemic delivery, offering a vastly superior quality of life compared to invasive intrathecal injections.
+________________
+4. Clinical Development: Niemann-Pick Disease Type C1 (NPC1)
+The flagship program for the merged entity is the TransportNPC™ trial. NPC1 is a rare, fatal genetic disorder with a heterogeneous presentation ranging from rapidly fatal infantile forms to chronic adult-onset neurodegeneration.
+4.1 The TransportNPC™ Phase 3 Trial (NCT04860960)
+This study represents the culmination of over a decade of research and is the single most important value driver for Rafael Holdings.
+Study Design and Parameters:
+* Objective: To evaluate the safety and efficacy of Trappsol® Cyclo™ compared to placebo.
+* Enrollment: The study completed enrollment in May 2024 with 94 patients across 25 sites in 13 countries.4
+* Population: Patients aged 3 years and older with a confirmed diagnosis of NPC1.
+* Dosing Regimen: 2,000 mg/kg administered intravenously every two weeks.
+* Duration: 96 weeks, with a comprehensive analysis at 48 weeks and 96 weeks.24
+Primary Endpoints:
+The trial utilizes specific clinical severity scales accepted by regulators:
+* US Endpoint: The 4-Domain NPC Clinical Severity Scale (4D-NPC-CSS), assessing Ambulation, Fine Motor Skills, Speech, and Swallow.
+* EU Endpoint: The 5-Domain NPC Clinical Severity Scale (5D-NPC-CSS), which adds a Cognition domain.4
+Current Status: The 2025 Interim Analysis:
+In June 2025, a critical de-risking event occurred. The independent Data Monitoring Committee (DMC) reviewed unblinded safety and efficacy data from the 48-week interim analysis.
+* DMC Recommendation: The committee recommended the continuation of the study without modification.5
+* Analysis: This outcome is interpreted positively. In clinical trials of progressive neurodegenerative diseases, early stopping for efficacy is statistically rare. The recommendation to continue implies that the drug did not fail for futility (lack of efficacy) and demonstrated an acceptable safety profile. It effectively clears the path for the full 96-week dataset, expected in mid-2026.
+4.2 The Pediatric Sub-Study: Efficacy in the Youngest Patients
+Recognizing that NPC often presents with visceral symptoms (hepatosplenomegaly) in infants before neurological decline sets in, the company initiated a sub-study for patients aged birth to 3 years.
+Key Data (September 2025 Release):
+Data presented at the ICIEM conference in September 2025 provided the first look at long-term efficacy in this fragile population.
+* Cohort: 10 patients enrolled; analysis focused on those completing 48 weeks.
+* Outcomes:
+   * 7 out of 9 patients (78%) showed stabilization or improvement in the Clinical Global Impression of Severity (CGI-S) score.
+   * 6 out of 7 patients (86%) reaching 48 weeks showed stabilization or improvement in the Clinical Global Impression of Change (CGI-C).4
+* Safety: The adverse event profile was consistent with the known safety of cyclodextrins, with most events being mild to moderate. Importantly, no drug-related Serious Adverse Events (SAEs) were reported in this sub-study.7
+Strategic Implication:
+This data suggests that early intervention with Trappsol® Cyclo™ may act as a preventative therapy, halting disease progression before irreversible neurological damage occurs. This supports a broader label claim upon potential approval.
+4.3 Compassionate Use and Long-Term Data
+Data from compassionate use programs continues to support the long-term safety profile. Patients treated for over 2 years in open-label extensions have shown disease stability or a slowing of progression compared to the natural history of NPC, which typically involves a linear decline of 2.15 points per year on the severity scale.28
+________________
+5. Clinical Development: Alzheimer's Disease (AD)
+Rafael Holdings is leveraging the mechanistic overlap between NPC and Alzheimer's to expand its total addressable market (TAM) exponentially.
+5.1 The Scientific Link: Cholesterol and Neurodegeneration
+The "Lipid Invasion Model" of Alzheimer's posits that BBB breakdown and cholesterol dysregulation are upstream drivers of AD pathology.
+* APOE4: The APOE4 allele, the primary genetic risk factor for AD, is fundamentally a cholesterol transport protein. Defective cholesterol transport leads to lipid raft expansion.
+* Amyloid and Tau: APP processing occurs in lipid rafts; excess cholesterol promotes the amyloidogenic pathway. Furthermore, cholesterol accumulation in endosomes impairs the clearance of phosphorylated Tau.22
+By mobilizing cholesterol, Trappsol® Cyclo™ is hypothesized to restore lysosomal clearance, reduce amyloid plaque burden, and decrease Tau pathology, effectively treating the "upstream" metabolic cause of AD rather than just the downstream protein aggregates.
+5.2 Phase 2b Trial Overview (NCT05607615)
+The company is currently executing a Phase 2b trial in Early Alzheimer's Disease.
+Table 1: Phase 2b Alzheimer's Trial Design
+Feature
+	Details
+	Status
+	Active; Enrollment Ongoing (First patient dosed Jan 2023)
+	Design
+	Randomized, Double-Blind, Placebo-Controlled, Parallel Group
+	Participants
+	~90-120 patients (Age 50-80) with Early AD (MCI or Mild Dementia)
+	Arms
+	1. Trappsol® Cyclo™ 500 mg/kg (IV)
+
+
+2. Trappsol® Cyclo™ 1000 mg/kg (IV)
+
+
+3. Placebo
+	Frequency
+	Monthly infusions for 6 months
+	Primary Endpoint
+	Safety and Tolerability
+	Secondary Endpoints
+	ADAS-Cog-14, CDR-SB, MMSE-2 (Cognitive and Functional Measures)
+	Biomarkers
+	Plasma/CSF Tau and Amyloid markers; Cholesterol metabolites
+	Clinical Context:
+While the primary endpoint is safety, the study is powered to detect signals in cognitive measures. A single-patient compassionate use case, where an AD patient received monthly infusions for 18 months, demonstrated stabilization of disease and improvement in behavioral symptoms (agitation, word-finding), providing the anecdotal proof-of-concept for this larger trial.22
+________________
+6. Portfolio Review: Oncology and Real Estate
+While Cyclo Therapeutics is the primary engine, Rafael Holdings maintains a portfolio of legacy assets that contribute to its valuation and risk profile.
+6.1 Cornerstone Pharmaceuticals (Formerly Rafael Pharmaceuticals)
+Cornerstone is focused on the field of cancer metabolism, developing continuous therapies that target the mitochondrial energy production of tumor cells.
+* Lead Asset: CPI-613® (devimistat).
+* Mechanism: It is a first-in-class small molecule that inhibits the Tricarboxylic Acid (TCA) cycle. It specifically targets the Pyruvate Dehydrogenase (PDH) and Alpha-Ketoglutarate Dehydrogenase (KGDH) complexes, essentially starving the cancer cell of energy.
+* Clinical Status:
+   * The Phase 3 Setback: The pivotal AVENGER 500 trial in metastatic pancreatic cancer failed to meet its primary endpoint of Overall Survival (OS) (11.1 months devimistat vs 11.7 months control). Similarly, the ARMADA 2000 trial in Acute Myeloid Leukemia (AML) did not meet efficacy hurdles.30
+   * Current Development: Despite these high-profile failures, development continues in niche indications where the metabolic mechanism may be more effective. A Phase 1 trial (NCT05325281) combining CPI-613 with chemoradiation for pancreatic adenocarcinoma is active, with completion expected in July 2025.31 Another Phase 2 trial explores its use in Relapsed/Refractory Burkitt's Lymphoma.32
+* Assessment: Cornerstone represents a "call option" for Rafael. The market has largely written off the asset following the Phase 3 failures, meaning any positive data from ongoing niche trials would represent pure upside.
+6.2 LipoMedix Pharmaceuticals
+Rafael Holdings owns approximately 95% of LipoMedix, an Israeli subsidiary.33
+* Lead Asset: Promitil® (Pegylated Liposomal Mitomycin-C Prodrug).
+* Differentiation: Promitil is a "prodrug" of the chemotherapy Mitomycin-C. It remains inactive while circulating in the liposome and is activated only upon reaching the reducing environment of the tumor. This mechanism is designed to minimize the severe bone marrow toxicity associated with free Mitomycin-C.
+* Status: A Phase 1b trial was successfully completed. In 2024, LipoMedix initiated a Phase 2a trial in Israel targeting BRCA-mutated ovarian and pancreatic cancers. Preliminary data from this study is anticipated in late 2025.34
+6.3 Real Estate Assets
+Historically, Rafael Holdings was a real estate company. The divestiture of these assets has been the primary source of non-dilutive funding for the pharmaceutical pipeline.
+* 520 Broad Street Sale: In August 2022, Rafael sold its flagship 20-story office building and garage in Newark, NJ, to affiliates of The Sinai Equity Group for $49.4 million. The net proceeds of ~$33 million were crucial in fortifying the balance sheet ahead of the Cyclo merger.36
+* Remaining Holdings: As of the Fiscal Year 2025 10-K filing (July 31, 2025), the only remaining real estate asset is a portion of a commercial building in Jerusalem, Israel. This generates minor rental income but is considered non-core to the future business strategy.33
+________________
+7. Financial Analysis
+Rafael Holdings presents a robust balance sheet for a clinical-stage biotech, characterized by high cash reserves relative to its market capitalization.
+7.1 Balance Sheet Strength (As of July 31, 2025)
+Table 2: Fiscal Year 2025 Financial Snapshot
+
+
+Metric
+	Value
+	Context
+	Cash & Cash Equivalents
+	$52.8 Million
+	Strong liquidity position.17
+	Total Assets
+	$114.1 Million
+	Includes cash, clinical prepayments, and IP.17
+	Total Liabilities
+	$15.7 Million
+	Very low debt leverage; healthy equity ratio.17
+	R&D Expenses (FY 2025)
+	$12.8 Million
+	Sharp increase from $4.2M in FY24 due to consolidation of Cyclo.17
+	Net Loss (FY 2025)
+	($30.5 Million)
+	Driven by increased R&D and G&A post-merger.17
+	Shares Outstanding
+	~31.2 Million (Class B)
+	.35
+	7.2 The 2025 Rights Offering
+To ensure sufficient capital to reach the TransportNPC™ 96-week readout without relying on volatile public markets, Rafael executed a Rights Offering in June 2025.
+* Capital Raised: $25.0 Million in gross proceeds.
+* Structure: Existing shareholders were given rights to purchase shares at $1.28.
+* Insider Confidence: The offering included a massive backstop commitment of $21.0 million from the Jonas family and affiliates. This high level of insider participation ($21M of the $25M total) signals extreme conviction from the controlling shareholders in the upcoming clinical data.8
+7.3 Valuation Anomaly
+As of late 2025, Rafael Holdings (NYSE: RFL) trades with a market capitalization of approximately $63.67 million.6
+* Enterprise Value (EV): With ~$53 million in cash and minimal debt, the Enterprise Value is approximately $10-15 million.
+* Interpretation: The market is effectively valuing the Phase 3 Trappsol® Cyclo™ program, the Alzheimer's pipeline, and the Cornerstone/LipoMedix assets at nearly zero. This creates a highly asymmetric risk/reward profile where the downside is buffered by cash per share, while the upside from clinical success is largely unpriced.
+________________
+8. Regulatory and Commercial Outlook
+8.1 The Priority Review Voucher (PRV) Opportunity
+A critical, often overlooked asset is the Rare Pediatric Disease Designation granted to Trappsol® Cyclo™.
+* Mechanism: If the FDA approves Trappsol® Cyclo™ for NPC (a rare pediatric disease), Rafael Holdings is eligible to receive a Priority Review Voucher.
+* Monetization: A PRV allows a pharma company to expedite the review of any future drug. These vouchers are transferable and are routinely sold on the open market.
+* Valuation: In 2024-2025, PRVs have transacted in the range of $80 million to $100 million.
+* Impact: The sale of a PRV alone could generate cash exceeding Rafael's current market capitalization, providing a non-dilutive windfall to fund commercialization or future dividends.7
+8.2 Intellectual Property
+Cyclo Therapeutics has built a defensive IP moat around Trappsol® Cyclo™:
+* Composition of Matter: Patents cover the specific mixture profile (fingerprint) of HPβCD species, preventing generic competition from referencing standard HPβCD data.
+* Method of Use: In July 2024, the European Patent Office granted a patent specifically for "Methods for Treating Alzheimer's Disease," extending exclusivity into the massive AD market.38
+________________
+9. Conclusion
+The merger of Rafael Holdings and Cyclo Therapeutics has created a streamlined biotechnology entity that is chemically differentiated, clinically advanced, and financially resilient.
+The scientific evidence—ranging from the unique mass spectrometry fingerprint of Trappsol® Cyclo™ to the stabilization of disease in pediatric NPC patients—supports the hypothesis that this is a biologically active and distinct therapeutic agent. The June 2025 decision by the DMC to continue the Phase 3 TransportNPC™ trial serves as a crucial intermediate validation of safety and non-futility.
+Financially, the company represents a distinct arbitrage opportunity. Trading near its cash value, with a "free" option on a Phase 3 readout and a potentially lucrative Priority Review Voucher, Rafael Holdings offers a risk profile that is significantly buffered compared to typical micro-cap biotechs. The heavy insider buying via the 2025 Rights Offering further underscores a misalignment between public market pricing and insider confidence.
+Key Upcoming Catalysts:
+1. LipoMedix Phase 2 Data: Preliminary results from Israel (Late 2025).
+2. Alzheimer's Phase 2b Updates: Potential interim safety/enrollment updates (2025-2026).
+3. TransportNPC™ Topline Data: The definitive Phase 3 readout (Mid-2026).
+For stakeholders, the primary risk remains the binary outcome of the TransportNPC™ trial. However, the structural and financial protections engineered by management—specifically the cash buffer and real estate divestitures—provide a runway that few competitors in the rare disease space possess.
+________________
+Table 3: Summary of Key Clinical Assets
+Asset
+	Indication
+	Phase
+	Status
+	Key Differentiator
+	Next Milestone
+	Trappsol® Cyclo™
+	Niemann-Pick Type C1
+	Phase 3
+	Active (TransportNPC)
+	Systemic IV delivery; CNS penetration
+	Topline Data (Mid-2026)
+	Trappsol® Cyclo™
+	Early Alzheimer's
+	Phase 2b
+	Active (NCT05607615)
+	Targets upstream cholesterol defect
+	Completion ~2026
+	CPI-613 (Devimistat)
+	Pancreatic Cancer
+	Phase 1
+	Active (NCT05325281)
+	Mitochondria metabolic inhibitor
+	Study Completion (July 2025)
+	Promitil®
+	Ovarian/Pancreatic
+	Phase 2
+	Active (Israel)
+	Liposomal prodrug delivery
+	Preliminary Data (Late 2025)
+	Works cited
+1. Hydroxypropyl-β-cyclodextrin, accessed December 21, 2025, https://www.alzdiscovery.org/uploads/cognitive_vitality_media/Hydroxypropyl-%CE%B2-cyclodextrin.pdf
+2. Characterization of hydroxypropyl-beta-cyclodextrins used in ... - NIH, accessed December 21, 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC5393605/
+3. (PDF) Characterization of hydroxypropyl-beta-cyclodextrins used in ..., accessed December 21, 2025, https://www.researchgate.net/publication/316174490_Characterization_of_hydroxypropyl-beta-cyclodextrins_used_in_the_treatment_of_Niemann-Pick_Disease_type_C1
+4. Rafael Holdings Announces Presentation of Preliminary ... - Investors, accessed December 21, 2025, https://rafaelholdings.irpass.com/Rafael-Holdings-Announces-Presentation-of-Preliminary-Data-from-Ongoing-Phase-3-TransportNPC-Open-Label--Single-Arm-Sub-Study-in-Patients-Less-Than-3-Years-Old-9-16-2025
+5. Press Release, dated June 11, 2025, reporting the results ... - SEC.gov, accessed December 21, 2025, https://www.sec.gov/Archives/edgar/data/1713863/000121390025053266/ea024528601ex99-1_rafael.htm
+6. Rafael Holdings (RFL) Stock price today - quote & chart - Kraken, accessed December 21, 2025, https://www.kraken.com/stocks/rfl
+7. Rafael Holdings Announces Presentation of Preliminary Data, accessed December 21, 2025, https://www.globenewswire.com/news-release/2025/09/16/3150725/0/en/Rafael-Holdings-Announces-Presentation-of-Preliminary-Data-from-Ongoing-Phase-3-TransportNPC-Open-Label-Single-Arm-Sub-Study-in-Patients-Less-Than-3-Years-Old.html
+8. Rafael Holdings, Inc. Announces Final Results and Closing of Righ, accessed December 21, 2025, https://natlawreview.com/press-releases/rafael-holdings-inc-announces-final-results-and-closing-rights-offering
+9. RAFAEL HOLDINGS, INC. - Annual Reports, accessed December 21, 2025, https://www.annualreports.com/HostedData/AnnualReportArchive/r/NYSE_RFL_2019.pdf
+10. News - Rafael Holdings, accessed December 21, 2025, https://rafaelholdings.com/rafael-holdings-home/
+11. Cyclo Therapeutics Announces Closing of Strategic Investment ..., accessed December 21, 2025, https://cyclotherapeutics.com/cyclo-therapeutics-announces-closing-of-strategic-investment-through-a-2-1-million-private-placement-from-rafael-holdings-inc-nyserfl/
+12. Rafael Holdings and Cyclo Therapeutics enter merger deal, accessed December 21, 2025, https://www.pharmaceutical-technology.com/news/rafael-cyclo-merger-deal/
+13. registration statement - SEC.gov, accessed December 21, 2025, https://www.sec.gov/Archives/edgar/data/1713863/000121390025002460/ea0216930-06.htm
+14. Rafael Holdings Completes Merger with Cyclo Therapeutics ..., accessed December 21, 2025, https://cyclotherapeutics.com/rafael-holdings-completes-merger-with-cyclo-therapeutics-following-shareholder-approvals/
+15. Rafael Holdings and Cyclo Therapeutics Merger: What Investors ..., accessed December 21, 2025, https://www.tradingcalendar.com/post/rafael-holdings-and-cyclo-therapeutics-merger-what-investors-should-know-rfl-cyth
+16. Rafael Holdings Announces Leadership Transition ... - Nasdaq, accessed December 21, 2025, https://www.nasdaq.com/articles/rafael-holdings-announces-leadership-transition-following-merger-cyclo-therapeutics-and
+17. Rafael Holdings Reports Fourth Quarter and Full Year Fiscal 2025 ..., accessed December 21, 2025, https://rafaelholdings.irpass.com/Rafael-Holdings-Reports-Fourth-Quarter-and-Full-Year-Fiscal-2025-Financial-Results-10-29-2025
+18. accessed December 21, 2025, https://pubmed.ncbi.nlm.nih.gov/28414792/#:~:text=We%20observed%20that%20the%20number,both%20samples%20are%20ammonium%20adducts.
+19. Solving the puzzle of 2-hydroxypropyl β-cyclodextrin - ResearchGate, accessed December 21, 2025, https://www.researchgate.net/publication/379908822_Solving_the_puzzle_of_2-hydroxypropyl_b-cyclodextrin_Detailed_assignment_of_the_substituent_distribution_by_NMR_spectroscopy
+20. TransportNPC™: A Phase 3 Global Trial of Trappsol, accessed December 21, 2025, https://cyclotherapeutics.com/wp-content/uploads/2023/03/SIMD-Presentation-Poster_March-2023-1.pdf
+21. Trappsol® Cyclo™ - cyclotherapeutics, accessed December 21, 2025, https://cyclotherapeutics.com/trappsol-cyclo/
+22. Trappsol® Cyclo™ | ALZFORUM, accessed December 21, 2025, https://www.alzforum.org/therapeutics/trappsolr-cyclotm
+23. phase 3 global trial of intravenous trappsol® cyclo™ in patients, accessed December 21, 2025, https://cyclotherapeutics.com/wp-content/uploads/2024/09/SSIEM-2409-Poster-301-Main-study.pdf
+24. NCT04860960 | Phase 3 Study to Evaluate Intravenous Trappsol(R ..., accessed December 21, 2025, https://clinicaltrials.gov/study/NCT04860960
+25. Cyclo Therapeutics Presents Encouraging Preliminary Safety Data ..., accessed December 21, 2025, https://www.businesswire.com/news/home/20240905016909/en/Cyclo-Therapeutics-Presents-Encouraging-Preliminary-Safety-Data-from-Ongoing-Pivotal-Phase-3-Study-and-Substudy-for-the-Treatment-of-Niemann-Pick-Disease-Type-C1-NPC1
+26. Rafael Holdings Reports Second Quarter Fiscal 2025 Financial ..., accessed December 21, 2025, https://rafaelholdings.irpass.com/Rafael-Holdings-Reports-Second-Quarter-Fiscal-2025-Financial-Results-3-13-2025
+27. Cyclo Therapeutics Presents Positive Preliminary Data from ..., accessed December 21, 2025, https://cyclotherapeutics.com/cyclo-therapeutics-presents-positive-preliminary-data-from-ongoing-phase-3-transportnpc-open-label-sub-study-in-patients-3-years-old/
+28. Trappsol Cyclo Shows Promising Results in Newborns With ..., accessed December 21, 2025, https://www.neurologylive.com/view/trappsol-cyclo-shows-promising-results-newborns-niemann-pick-disease-type-c1
+29. NASDAQ: CYTH cyclotherapeutics.com - Public now, accessed December 21, 2025, https://docs.publicnow.com/viewDoc.aspx?filename=182664\EXT\334F952046D929EAE20D105C0CC8082C352CD5B3_73D0CA3136CA3B64BF413EFE456E6041AB98CE5B.PDF
+30. Devimistat (CPI-613) With Modified Fluorouarcil, Oxaliplatin ..., accessed December 21, 2025, https://ascopubs.org/doi/abs/10.1200/JCO.23.02659
+31. Study Details | NCT05325281 | CPI-613 (Devimistat) in Combination ..., accessed December 21, 2025, https://www.clinicaltrials.gov/study/NCT05325281
+32. Press Releases - Cornerstone Pharmaceuticals, accessed December 21, 2025, https://cornerstonepharma.com/press-releases
+33. Rafael Holdings Inc.: Quarterly Report for Quarter Ending April 30 ..., accessed December 21, 2025, https://www.moneycontroller.co.uk/finance-news/rafael-holdings-inc/quarterly-report-for-quarter-ending-april-30-2025-form-10-q-2964032
+34. RAFAEL HOLDINGS, INC. - Amazon S3, accessed December 21, 2025, https://s3.amazonaws.com/b2icontent.irpass.cc/2323/195481.pdf
+35. Rafael Holdings Reports Third Quarter Fiscal 2025 Financial Results, accessed December 21, 2025, https://money.tmx.com/quote/RFL:US/news/4697960146615081/Rafael_Holdings_Reports_Third_Quarter_Fiscal_2025_Financial_Results
+36. Biopharma firm sells 500000 sq. ft. Newark office building, parking ..., accessed December 21, 2025, https://re-nj.com/biopharma-firm-sells-500000-sq-ft-newark-office-building-parking-garage-for-49-million/
+37. Notes to the Consolidated Financial Statements - SEC.gov, accessed December 21, 2025, https://www.sec.gov/Archives/edgar/data/1713863/000121390025120897/ea0268691-10q_rafael.htm
+38. Cyclo Therapeutics Reports Second Quarter 2024 Financial Results ..., accessed December 21, 2025, https://cyclotherapeutics.com/cyclo-therapeutics-reports-second-quarter-2024-financial-results-and-provides-business-update/
+39. News - cyclotherapeutics, accessed December 21, 2025, https://cyclotherapeutics.com/news/
