@@ -54,7 +54,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${inter.variable} antialiased bg-cyclo-navy text-cyclo-white selection:bg-cyclo-teal selection:text-cyclo-navy`}
+        className={`${inter.variable} antialiased bg-white text-cyclo-navy selection:bg-cyclo-teal selection:text-cyclo-navy`}
       >
         <Navbar />
         <main className="min-h-screen flex flex-col">

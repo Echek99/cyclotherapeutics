@@ -1,9 +1,9 @@
 import HeroSection from "@/components/home/HeroSection";
 import ScienceTeaser from "@/components/home/ScienceTeaser";
 import InteractivePipeline from "@/components/home/InteractivePipeline";
-import PatientStories from "@/components/home/PatientStories";
+import EmotiveCarousel from "@/components/patients/EmotiveCarousel";
 import FeaturedStories from "@/components/home/FeaturedStories";
-import InvestorTicker from "@/components/home/InvestorTicker";
+import FinancialSnapshot from "@/components/home/FinancialSnapshot";
 import MergerBanner from "@/components/home/MergerBanner";
 
 export default function Home() {
@@ -11,11 +11,13 @@ export default function Home() {
     <>
       <HeroSection />
       <MergerBanner />
-      <InvestorTicker />
+      <FinancialSnapshot />
       <ScienceTeaser />
       <InteractivePipeline />
       <FeaturedStories />
-      <PatientStories />
+      <div className="py-20">
+        <EmotiveCarousel />
+      </div>
     </>
   );
 }

@@ -10,13 +10,13 @@ export default function InvestorTicker() {
                 {/* Ticker Info */}
                 <div className="flex items-center gap-8">
                     <div className="flex flex-col">
-                        <span className="text-xs text-white/50 uppercase tracking-widest">NASDAQ</span>
-                        <span className="text-2xl font-bold text-white tracking-widest">CYTH</span>
+                        <span className="text-xs text-white/50 uppercase tracking-widest">NYSE</span>
+                        <span className="text-2xl font-bold text-white tracking-widest">RFL</span>
                     </div>
                     <div className="h-8 w-[1px] bg-white/10" />
                     <div className="flex flex-col">
                         <span className="text-xs text-white/50 uppercase tracking-widest">Stock Price</span>
-                        <span className="text-lg font-mono text-cyclo-teal">$1.42 <span className="text-xs text-green-400 ml-1">▲ +2.1%</span></span>
+                        <span className="text-lg font-mono text-cyclo-teal">$2.04 <span className="text-xs text-green-400 ml-1">▲ +1.8%</span></span>
                     </div>
                 </div>
 
@@ -25,7 +25,7 @@ export default function InvestorTicker() {
                     <div className="flex items-center justify-between md:justify-end gap-4 p-3 rounded-md bg-white/5 border border-white/5 hover:bg-white/10 transition-colors cursor-pointer group">
                         <span className="text-xs text-cyclo-teal font-bold uppercase whitespace-nowrap px-2 py-1 bg-cyclo-teal/10 rounded">Press Release</span>
                         <p className="text-sm text-white truncate max-w-[200px] md:max-w-md group-hover:text-cyclo-teal transition-colors">
-                            Cyclo Therapeutics Announces Positive Interim Data from TransportNPC Study
+                            TransportNPC™ Phase 3 Interim Analysis: DMC Recommends Study Continuation
                         </p>
                         <ArrowUpRight className="w-4 h-4 text-white/50 group-hover:text-white transition-colors" />
                     </div>

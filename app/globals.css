@@ -10,9 +10,15 @@
 }
 
 :root {
-  /* Set default theme to the detailed navy/white combo */
-  --background: #0B192E;
-  --foreground: #F8FAFC;
+  /* Clean Corporate Theme (White/Navy) */
+  --background: #FFFFFF;
+  --foreground: #0B192E;
+
+  --color-cyclo-navy: #0B192E;
+  --color-cyclo-blue: #303ca2;
+  --color-cyclo-teal: #39d4c4;
+  --color-cyclo-white: #F8FAFC;
+  /* Keeping this for light gray backgrounds */
 }
 
 body {
@@ -21,4 +27,14 @@ body {
   font-family: var(--font-sans), sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .glow-text {
+    text-shadow: 0 0 20px rgba(57, 212, 196, 0.5);
+  }
+
+  .bg-ambient-warmth {
+    background-image: radial-gradient(circle at 50% 0%, rgba(255, 240, 220, 0.08) 0%, transparent 60%);
+  }
 }
